@@ -2,6 +2,10 @@
 
 A Model Context Protocol (MCP) server that provides SSH functionality including file copying between servers, command execution, and file management.
 
+<a href="https://glama.ai/mcp/servers/@widjis/mcp-ssh">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@widjis/mcp-ssh/badge" alt="SSH Server MCP server" />
+</a>
+
 ## Features
 
 - 🔐 **SSH Connection Management**: Connect to multiple SSH servers with connection pooling
